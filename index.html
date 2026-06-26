@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="calculator-shell">
+    <section class="calculator">
+      <div class="display">
+        <div class="history-header">
+          <button id="history-toggle" class="history-toggle" title="Toggle history">
+            <span class="history-icon">📋</span>
+          </button>
+        </div>
+        <div id="history" class="history"></div>
+        <div id="current" class="current">0</div>
+      </div>
+
+      <div class="buttons-grid">
+        <button class="button button--function" data-action="clear">AC</button>
+        <button class="button button--function" data-action="backspace">⌫</button>
+        <button class="button button--function button--unary" data-action="percent">%</button>
+        <button class="button button--operator" data-value="/">÷</button>
+
+        <button class="button button--function button--unary" data-action="inverse">1/x</button>
+        <button class="button button--function button--unary" data-action="square">x²</button>
+        <button class="button button--function button--unary" data-action="sqrt">√x</button>
+        <button class="button button--operator" data-value="*">×</button>
+
+        <button class="button" data-value="7">7</button>
+        <button class="button" data-value="8">8</button>
+        <button class="button" data-value="9">9</button>
+        <button class="button button--operator" data-value="-">−</button>
+
+        <button class="button" data-value="4">4</button>
+        <button class="button" data-value="5">5</button>
+        <button class="button" data-value="6">6</button>
+        <button class="button button--operator" data-value="+">+</button>
+
+        <button class="button" data-value="1">1</button>
+        <button class="button" data-value="2">2</button>
+        <button class="button" data-value="3">3</button>
+        <button class="button button--equal" data-action="equals">=</button>
+
+        <button class="button button--zero" data-value="0">0</button>
+        <button class="button" data-value=".">.</button>
+      </div>
+    </section>
+
+    <div id="history-modal" class="history-modal hidden">
+      <div class="history-modal-content">
+        <div class="history-modal-header">
+          <h3>Calculation History</h3>
+          <button id="history-close" class="history-close">✕</button>
+        </div>
+        <div id="history-list" class="history-list"></div>
+        <div class="history-modal-footer">
+          <button id="history-clear" class="button-secondary">Clear History</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
