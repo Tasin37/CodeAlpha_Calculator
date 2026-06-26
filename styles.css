@@ -100,16 +100,16 @@ body {
 
 .buttons-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(72px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(4, minmax(56px, 1fr));
+  gap: 12px;
   padding: 20px;
 }
 
 .button {
   border: none;
   border-radius: 18px;
-  padding: 20px 0;
-  font-size: 1.25rem;
+  padding: 18px 0;
+  font-size: 1.2rem;
   font-weight: 600;
   color: var(--text);
   background: var(--button);
